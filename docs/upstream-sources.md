@@ -85,7 +85,7 @@ currently points at.
 | React Hook Form | `frontend/data/upstream/react-hook-form` | [`b27cca1638`](https://github.com/react-hook-form/react-hook-form/commit/b27cca16383a73aa0e435a61924d038301cdf807) | `frontend/data/patterns` |
 | Zod | `frontend/data/upstream/zod` | [`9758cb66f4`](https://github.com/colinhacks/zod/commit/9758cb66f47e82328f80ca59974dad0707f9ed48) | `frontend/data/patterns` |
 | Chart.js | `frontend/chartjs/upstream/Chart.js` | [`888e9f1426`](https://github.com/chartjs/Chart.js/commit/888e9f1426647c720e6a6846f28ce3216b870904) | `frontend/chartjs/examples` |
-| react-chartjs-2 | `frontend/chartjs/upstream/react-chartjs-2` | [`ca69473b5d`](https://github.com/reactchartjs/react-chartjs-2/commit/ca69473b5d0fb61356004fdec21dee185a03556c) | `frontend/chartjs/examples` |
+| react-chartjs-2 | `frontend/chartjs/upstream/react-chartjs-2` | [`0c925fb39b`](https://github.com/reactchartjs/react-chartjs-2/commit/0c925fb39bfb4a46f462bf65d8d38cd6bf9cedd5) | `frontend/chartjs/examples` |
 | cmdk | `frontend/interaction/upstream/cmdk` | [`dd2250ed60`](https://github.com/dip/cmdk/commit/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3) | — _(nothing of ours depends on it)_ |
 | Sonner | `frontend/interaction/upstream/sonner` | [`8e4662b392`](https://github.com/emilkowalski/sonner/commit/8e4662b39255120b62138312058f5d77c0139a5e) | — _(nothing of ours depends on it)_ |
 | Vaul | `frontend/interaction/upstream/vaul` | [`3e97aac6a3`](https://github.com/emilkowalski/vaul/commit/3e97aac6a38e4481bade71d7233ed6002e80f9b0) | — _(nothing of ours depends on it)_ |
