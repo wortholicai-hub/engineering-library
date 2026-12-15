@@ -83,7 +83,7 @@ currently points at.
 | Headless UI | `frontend/headless/upstream/headlessui` | [`eea57cf46f`](https://github.com/tailwindlabs/headlessui/commit/eea57cf46fd6767ed1059012f7073b88eb159fba) | — _(nothing of ours depends on it)_ |
 | TanStack Table | `frontend/data/upstream/table` | [`9fd5282b5d`](https://github.com/TanStack/table/commit/9fd5282b5d7d62401a7b60bcef21e7d0675f49c8) | `frontend/data/patterns` |
 | React Hook Form | `frontend/data/upstream/react-hook-form` | [`b38ffe507d`](https://github.com/react-hook-form/react-hook-form/commit/b38ffe507de977f65405c50a61b2180cf215eda8) | `frontend/data/patterns` |
-| Zod | `frontend/data/upstream/zod` | [`4690a905c2`](https://github.com/colinhacks/zod/commit/4690a905c2364ec0be6293ff663bc61a903b6184) | `frontend/data/patterns` |
+| Zod | `frontend/data/upstream/zod` | [`e3309646b9`](https://github.com/colinhacks/zod/commit/e3309646b9165cffa3e0af305d9c01f6167bc2da) | `frontend/data/patterns` |
 | Chart.js | `frontend/chartjs/upstream/Chart.js` | [`027cc91d6e`](https://github.com/chartjs/Chart.js/commit/027cc91d6ef936d545bb4eb630aecf298240c02a) | `frontend/chartjs/examples` |
 | react-chartjs-2 | `frontend/chartjs/upstream/react-chartjs-2` | [`08e83a6373`](https://github.com/reactchartjs/react-chartjs-2/commit/08e83a637319bef937386718e4745d4c711aafc8) | `frontend/chartjs/examples` |
 | cmdk | `frontend/interaction/upstream/cmdk` | [`dd2250ed60`](https://github.com/dip/cmdk/commit/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3) | — _(nothing of ours depends on it)_ |
