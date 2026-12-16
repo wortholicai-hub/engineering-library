@@ -89,7 +89,7 @@ currently points at.
 | cmdk | `frontend/interaction/upstream/cmdk` | [`dd2250ed60`](https://github.com/dip/cmdk/commit/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3) | — _(nothing of ours depends on it)_ |
 | Sonner | `frontend/interaction/upstream/sonner` | [`5469621730`](https://github.com/emilkowalski/sonner/commit/54696217303eb4ba3b14ff6abd9aa7d69e3a38ec) | — _(nothing of ours depends on it)_ |
 | Vaul | `frontend/interaction/upstream/vaul` | [`3e97aac6a3`](https://github.com/emilkowalski/vaul/commit/3e97aac6a38e4481bade71d7233ed6002e80f9b0) | — _(nothing of ours depends on it)_ |
-| react-resizable-panels | `frontend/interaction/upstream/react-resizable-panels` | [`6415051d58`](https://github.com/bvaughn/react-resizable-panels/commit/6415051d58ef289c0ad9c1edd4da4f3a6481305b) | — _(nothing of ours depends on it)_ |
+| react-resizable-panels | `frontend/interaction/upstream/react-resizable-panels` | [`6172d1728e`](https://github.com/bvaughn/react-resizable-panels/commit/6172d1728eaafd2ab2088f7f6fc2477be2dad377) | — _(nothing of ours depends on it)_ |
 | Next.js SaaS Starter | `frontend/starters/upstream/saas-starter` | [`6e33e58b1e`](https://github.com/nextjs/saas-starter/commit/6e33e58b1e553a41fe22e6b941a7229a002de361) | — _(nothing of ours depends on it)_ |
 | Next.js Enterprise Boilerplate | `frontend/starters/upstream/next-enterprise` | [`25879c7e0a`](https://github.com/Blazity/next-enterprise/commit/25879c7e0af2a5046ed5aad6b7f7665675c65854) | — _(nothing of ours depends on it)_ |
 | Next.js Boilerplate (ixartz) | `frontend/starters/upstream/next-js-boilerplate` | [`67daa8bf7a`](https://github.com/ixartz/Next-js-Boilerplate/commit/67daa8bf7abe0712c246a8425d30e5edc158a066) | — _(nothing of ours depends on it)_ |
