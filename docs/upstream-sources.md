@@ -87,7 +87,7 @@ currently points at.
 | Chart.js | `frontend/chartjs/upstream/Chart.js` | [`37cb68099e`](https://github.com/chartjs/Chart.js/commit/37cb68099ec22b4269540f16f2d848642977f59a) | `frontend/chartjs/examples` |
 | react-chartjs-2 | `frontend/chartjs/upstream/react-chartjs-2` | [`a7e43fcd44`](https://github.com/reactchartjs/react-chartjs-2/commit/a7e43fcd44863623c26055b0e5dfc5ee6c8d3576) | `frontend/chartjs/examples` |
 | cmdk | `frontend/interaction/upstream/cmdk` | [`dd2250ed60`](https://github.com/dip/cmdk/commit/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3) | — _(nothing of ours depends on it)_ |
-| Sonner | `frontend/interaction/upstream/sonner` | [`5469621730`](https://github.com/emilkowalski/sonner/commit/54696217303eb4ba3b14ff6abd9aa7d69e3a38ec) | — _(nothing of ours depends on it)_ |
+| Sonner | `frontend/interaction/upstream/sonner` | [`0d32cb4cda`](https://github.com/emilkowalski/sonner/commit/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b) | — _(nothing of ours depends on it)_ |
 | Vaul | `frontend/interaction/upstream/vaul` | [`3e97aac6a3`](https://github.com/emilkowalski/vaul/commit/3e97aac6a38e4481bade71d7233ed6002e80f9b0) | — _(nothing of ours depends on it)_ |
 | react-resizable-panels | `frontend/interaction/upstream/react-resizable-panels` | [`5cbc830589`](https://github.com/bvaughn/react-resizable-panels/commit/5cbc8305891c63d9378461d8e0fe769fffd8242b) | — _(nothing of ours depends on it)_ |
 | Next.js SaaS Starter | `frontend/starters/upstream/saas-starter` | [`6e33e58b1e`](https://github.com/nextjs/saas-starter/commit/6e33e58b1e553a41fe22e6b941a7229a002de361) | — _(nothing of ours depends on it)_ |
