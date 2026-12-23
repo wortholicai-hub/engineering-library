@@ -81,7 +81,7 @@ currently points at.
 | shadcn/ui | `frontend/shadcn/upstream/ui` | [`b37b8de86a`](https://github.com/shadcn-ui/ui/commit/b37b8de86abf8da35698ac8a0249118959330ed6) | `frontend/shadcn/templates` |
 | Radix Primitives | `frontend/headless/upstream/radix-primitives` | [`1f2d5fa3d4`](https://github.com/radix-ui/primitives/commit/1f2d5fa3d4c75b41cbde50f7b54746fde9af5a92) | — _(nothing of ours depends on it)_ |
 | Headless UI | `frontend/headless/upstream/headlessui` | [`eea57cf46f`](https://github.com/tailwindlabs/headlessui/commit/eea57cf46fd6767ed1059012f7073b88eb159fba) | — _(nothing of ours depends on it)_ |
-| TanStack Table | `frontend/data/upstream/table` | [`14700b3e8a`](https://github.com/TanStack/table/commit/14700b3e8ae8ae3058b703c83a302364bf10dca5) | `frontend/data/patterns` |
+| TanStack Table | `frontend/data/upstream/table` | [`32ff83bb6a`](https://github.com/TanStack/table/commit/32ff83bb6abdad2cc5d7b91ab3ea7bfefcaadbb6) | `frontend/data/patterns` |
 | React Hook Form | `frontend/data/upstream/react-hook-form` | [`87636ffd60`](https://github.com/react-hook-form/react-hook-form/commit/87636ffd609b2f519870bb59b508de472dfd7a17) | `frontend/data/patterns` |
 | Zod | `frontend/data/upstream/zod` | [`a68a1aee7b`](https://github.com/colinhacks/zod/commit/a68a1aee7b3b4c189bac19680dd6f0a1ac9e9e9f) | `frontend/data/patterns` |
 | Chart.js | `frontend/chartjs/upstream/Chart.js` | [`d782e20da0`](https://github.com/chartjs/Chart.js/commit/d782e20da05b1caccb3038f8a537f16cb7400ee9) | `frontend/chartjs/examples` |
