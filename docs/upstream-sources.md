@@ -79,7 +79,7 @@ currently points at.
 | Technology | Submodule path (upstream — do not edit) | Pinned commit | Internal code (safe to edit) |
 | --- | --- | --- | --- |
 | shadcn/ui | `frontend/shadcn/upstream/ui` | [`b37b8de86a`](https://github.com/shadcn-ui/ui/commit/b37b8de86abf8da35698ac8a0249118959330ed6) | `frontend/shadcn/templates` |
-| Radix Primitives | `frontend/headless/upstream/radix-primitives` | [`72b4895e76`](https://github.com/radix-ui/primitives/commit/72b4895e768dd6d54ba7e737413b0e48baad43a3) | — _(nothing of ours depends on it)_ |
+| Radix Primitives | `frontend/headless/upstream/radix-primitives` | [`1f2d5fa3d4`](https://github.com/radix-ui/primitives/commit/1f2d5fa3d4c75b41cbde50f7b54746fde9af5a92) | — _(nothing of ours depends on it)_ |
 | Headless UI | `frontend/headless/upstream/headlessui` | [`eea57cf46f`](https://github.com/tailwindlabs/headlessui/commit/eea57cf46fd6767ed1059012f7073b88eb159fba) | — _(nothing of ours depends on it)_ |
 | TanStack Table | `frontend/data/upstream/table` | [`14700b3e8a`](https://github.com/TanStack/table/commit/14700b3e8ae8ae3058b703c83a302364bf10dca5) | `frontend/data/patterns` |
 | React Hook Form | `frontend/data/upstream/react-hook-form` | [`87636ffd60`](https://github.com/react-hook-form/react-hook-form/commit/87636ffd609b2f519870bb59b508de472dfd7a17) | `frontend/data/patterns` |
