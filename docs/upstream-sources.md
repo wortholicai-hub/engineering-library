@@ -91,7 +91,7 @@ currently points at.
 | Vaul | `frontend/interaction/upstream/vaul` | [`3e97aac6a3`](https://github.com/emilkowalski/vaul/commit/3e97aac6a38e4481bade71d7233ed6002e80f9b0) | — _(nothing of ours depends on it)_ |
 | react-resizable-panels | `frontend/interaction/upstream/react-resizable-panels` | [`1cfc2ac393`](https://github.com/bvaughn/react-resizable-panels/commit/1cfc2ac3934473ac81b53e0cb5e294ac7a787683) | — _(nothing of ours depends on it)_ |
 | Next.js SaaS Starter | `frontend/starters/upstream/saas-starter` | [`6e33e58b1e`](https://github.com/nextjs/saas-starter/commit/6e33e58b1e553a41fe22e6b941a7229a002de361) | — _(nothing of ours depends on it)_ |
-| Next.js Enterprise Boilerplate | `frontend/starters/upstream/next-enterprise` | [`f68351f5e3`](https://github.com/Blazity/next-enterprise/commit/f68351f5e3e223e746bd431b154b1253486552a5) | — _(nothing of ours depends on it)_ |
+| Next.js Enterprise Boilerplate | `frontend/starters/upstream/next-enterprise` | [`877af0f3b4`](https://github.com/Blazity/next-enterprise/commit/877af0f3b427ed402b8019578088e19e744ca8dd) | — _(nothing of ours depends on it)_ |
 | Next.js Boilerplate (ixartz) | `frontend/starters/upstream/next-js-boilerplate` | [`bdb82ed7a8`](https://github.com/ixartz/Next-js-Boilerplate/commit/bdb82ed7a8527830f67c11cd9964d57386f30d97) | — _(nothing of ours depends on it)_ |
 | Next.js Commerce | `frontend/starters/upstream/commerce` | [`f7521d57d2`](https://github.com/vercel/commerce/commit/f7521d57d29f0eb3d23c1399cf9bb299d61fcd21) | — _(nothing of ours depends on it)_ |
 | Taxonomy (shadcn) | `frontend/starters/upstream/taxonomy` | [`298a8857c7`](https://github.com/shadcn-ui/taxonomy/commit/298a8857c7128a0d121e7f699dfd729f23b3966d) | — _(nothing of ours depends on it)_ |
