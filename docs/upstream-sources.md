@@ -82,7 +82,7 @@ currently points at.
 | Radix Primitives | `frontend/headless/upstream/radix-primitives` | [`559041d325`](https://github.com/radix-ui/primitives/commit/559041d3257ccf33cfc6bf026b9c17c40528d33d) | — _(nothing of ours depends on it)_ |
 | Headless UI | `frontend/headless/upstream/headlessui` | [`eea57cf46f`](https://github.com/tailwindlabs/headlessui/commit/eea57cf46fd6767ed1059012f7073b88eb159fba) | — _(nothing of ours depends on it)_ |
 | TanStack Table | `frontend/data/upstream/table` | [`db2f7bde83`](https://github.com/TanStack/table/commit/db2f7bde8377c5aadd02e3003b704c345ecbfcb4) | `frontend/data/patterns` |
-| React Hook Form | `frontend/data/upstream/react-hook-form` | [`2b16801d2b`](https://github.com/react-hook-form/react-hook-form/commit/2b16801d2b95db116c070f032eb5763a8754361e) | `frontend/data/patterns` |
+| React Hook Form | `frontend/data/upstream/react-hook-form` | [`a2a8024e88`](https://github.com/react-hook-form/react-hook-form/commit/a2a8024e88390477e418b0bd9b3b953fedb4361f) | `frontend/data/patterns` |
 | Zod | `frontend/data/upstream/zod` | [`03e2223d5b`](https://github.com/colinhacks/zod/commit/03e2223d5bdf5c0ff97d2eeb59ce9aa608d10c4a) | `frontend/data/patterns` |
 | Chart.js | `frontend/chartjs/upstream/Chart.js` | [`d96eb34e1f`](https://github.com/chartjs/Chart.js/commit/d96eb34e1fcb60e0fc959fa0d3f7d23e372a5cc1) | `frontend/chartjs/examples` |
 | react-chartjs-2 | `frontend/chartjs/upstream/react-chartjs-2` | [`a7e43fcd44`](https://github.com/reactchartjs/react-chartjs-2/commit/a7e43fcd44863623c26055b0e5dfc5ee6c8d3576) | `frontend/chartjs/examples` |
