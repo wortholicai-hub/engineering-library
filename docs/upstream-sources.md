@@ -84,7 +84,7 @@ currently points at.
 | TanStack Table | `frontend/data/upstream/table` | [`fd32d8eaf8`](https://github.com/TanStack/table/commit/fd32d8eaf8140fc2c1eba45fa923d50c171a0cf4) | `frontend/data/patterns` |
 | React Hook Form | `frontend/data/upstream/react-hook-form` | [`0e3bc8ce93`](https://github.com/react-hook-form/react-hook-form/commit/0e3bc8ce93778620aca85ed2c904f1c434cec14b) | `frontend/data/patterns` |
 | Zod | `frontend/data/upstream/zod` | [`43ef1883df`](https://github.com/colinhacks/zod/commit/43ef1883df72bf73116cd49c5f9e5be057a6ced1) | `frontend/data/patterns` |
-| Chart.js | `frontend/chartjs/upstream/Chart.js` | [`3d9afb35f3`](https://github.com/chartjs/Chart.js/commit/3d9afb35f3bc588adb74f66f161e9a21fb9bef1f) | `frontend/chartjs/examples` |
+| Chart.js | `frontend/chartjs/upstream/Chart.js` | [`66e2ac84bc`](https://github.com/chartjs/Chart.js/commit/66e2ac84bcaa228c17adf8f797021012e63faec6) | `frontend/chartjs/examples` |
 | react-chartjs-2 | `frontend/chartjs/upstream/react-chartjs-2` | [`a7e43fcd44`](https://github.com/reactchartjs/react-chartjs-2/commit/a7e43fcd44863623c26055b0e5dfc5ee6c8d3576) | `frontend/chartjs/examples` |
 | cmdk | `frontend/interaction/upstream/cmdk` | [`dd2250ed60`](https://github.com/dip/cmdk/commit/dd2250ed608443e8f32bafc5fa2d1d07a3746aa3) | — _(nothing of ours depends on it)_ |
 | Sonner | `frontend/interaction/upstream/sonner` | [`0d32cb4cda`](https://github.com/emilkowalski/sonner/commit/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b) | — _(nothing of ours depends on it)_ |
