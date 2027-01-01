@@ -78,7 +78,7 @@ currently points at.
 
 | Technology | Submodule path (upstream — do not edit) | Pinned commit | Internal code (safe to edit) |
 | --- | --- | --- | --- |
-| shadcn/ui | `frontend/shadcn/upstream/ui` | [`00d00f6a6c`](https://github.com/shadcn-ui/ui/commit/00d00f6a6c64c5854dcfa5be1351d9f00c57383c) | `frontend/shadcn/templates` |
+| shadcn/ui | `frontend/shadcn/upstream/ui` | [`8e277dbcc3`](https://github.com/shadcn-ui/ui/commit/8e277dbcc3cb2753c3f0354455338f68443e63f8) | `frontend/shadcn/templates` |
 | Radix Primitives | `frontend/headless/upstream/radix-primitives` | [`c86dc05ec9`](https://github.com/radix-ui/primitives/commit/c86dc05ec93f24ef1a1475d551124abd7335365a) | — _(nothing of ours depends on it)_ |
 | Headless UI | `frontend/headless/upstream/headlessui` | [`eea57cf46f`](https://github.com/tailwindlabs/headlessui/commit/eea57cf46fd6767ed1059012f7073b88eb159fba) | — _(nothing of ours depends on it)_ |
 | TanStack Table | `frontend/data/upstream/table` | [`fd32d8eaf8`](https://github.com/TanStack/table/commit/fd32d8eaf8140fc2c1eba45fa923d50c171a0cf4) | `frontend/data/patterns` |
